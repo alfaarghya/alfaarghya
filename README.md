@@ -8,8 +8,14 @@
 
 # Hii 👋
 
-I'm Arghya Das aka @alfaarghya, a developer from INDIA 🇮🇳.
-I love to learn & work with new Technologies.
+I'm Arghya Das aka @alfaarghya, a Software Developer at GenWave (US), working remotely from INDIA 🇮🇳.
+
+I build APIs and tools other developers build on, and plug AI into real products.
+
+- **[alfa-leetcode-api](https://github.com/alfaarghya/alfa-leetcode-api)**: an API for LeetCode data. 844 ⭐, 2000+ requests a day. LeetWrap and LeetMasters run on it.
+- **[svgmaker-mcp](https://github.com/GenWaveLLC/svgmaker-mcp)**: MCP server that lets AI assistants create and edit SVGs with SVGMaker. I'm one of the main contributors.
+- **[rxpress](https://github.com/alfaarghya/rxpress)**: learning Rust by building an Express-style HTTP framework.
+
 
 ## 🔧 Technologies
 
